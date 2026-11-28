@@ -41,3 +41,9 @@ Prompt for each: Preserve the real jewelry, stone color and shape, metal details
 Prepared with the built-in imagegen editing tool using `images/bracelet_2.png` as the watermark style reference. The original JPG remains unchanged.
 
 - `20261128_003802-EDIT.jpg` -> `images/watermarked/purple-faceted-drop-earrings.png`
+
+## Amethyst chain earrings
+
+Prepared with the built-in imagegen editing tool using `images/bracelet_2.png` as the watermark style reference. The original JPG remains unchanged.
+
+- `20261128_003758.jpg` -> `images/watermarked/purple-teardrop-chain-earrings.png`
