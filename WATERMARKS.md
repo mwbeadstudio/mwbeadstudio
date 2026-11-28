@@ -65,3 +65,9 @@ Retouched with the built-in imagegen editing tool to focus the crop, balance the
 Retouched with the built-in imagegen editing tool to tighten the crop, balance reflections, clean lint from the black background, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
 
 - `20261120_154630.jpg` -> `images/watermarked/burmese-jadeite-floating-flower-bracelet.png`
+
+## Amethyst and black obsidian bracelet
+
+Retouched with the built-in imagegen editing tool to reduce reflections, improve stone detail, clean the fabric background, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
+
+- `20261116_145813.jpg` -> `images/watermarked/amethyst-black-obsidian-bracelet.png`
