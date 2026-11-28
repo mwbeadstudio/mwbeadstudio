@@ -35,3 +35,9 @@ Prepared with the built-in imagegen editing tool. The original JPGs remain uncha
 - `1000048484.jpg` -> `images/watermarked/jadeite-barrel-gold-filled-necklace.png`
 
 Prompt for each: Preserve the real jewelry, stone color and shape, metal details, wearer, and portrait framing. Gently balance exposure and clarity where helpful. Add the reference's faint neutral-gray thin cursive `MW Bead Studio` pattern, repeated diagonally rising right about 35 degrees in staggered rows, approximately 40% of the image width per repeat and 22% of the image height between rows. The reference controls watermark styling only.
+
+## Purple drop earrings
+
+Prepared with the built-in imagegen editing tool using `images/bracelet_2.png` as the watermark style reference. The original JPG remains unchanged.
+
+- `20261128_003802-EDIT.jpg` -> `images/watermarked/purple-faceted-drop-earrings.png`
