@@ -48,8 +48,8 @@ Prepared with the built-in imagegen editing tool using `images/bracelet_2.png` a
 
 - `20261128_003758.jpg` -> `images/watermarked/purple-teardrop-chain-earrings.png`
 
-## White bead chain necklace
+## Lavender jadeite and sterling silver necklace
 
 Retouched with the built-in imagegen editing tool to improve the crop and lighting, remove the distracting hanger loops and lint, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
 
-- `20261125_025347.jpg` -> `images/watermarked/white-bead-chain-necklace.png`
+- `20261125_025347.jpg` -> `images/watermarked/lavender-jadeite-sterling-necklace.png`
