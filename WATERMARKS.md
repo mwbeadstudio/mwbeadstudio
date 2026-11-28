@@ -53,3 +53,9 @@ Prepared with the built-in imagegen editing tool using `images/bracelet_2.png` a
 Retouched with the built-in imagegen editing tool to improve the crop and lighting, remove the distracting hanger loops and lint, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
 
 - `20261125_025347.jpg` -> `images/watermarked/lavender-jadeite-sterling-necklace.png`
+
+## Jadeite good luck red cord bracelet
+
+Retouched with the built-in imagegen editing tool to focus the crop, balance the lighting, remove the partial tag and lint, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
+
+- `20261120_150551.jpg` -> `images/watermarked/jadeite-good-luck-red-cord-bracelet.png`
