@@ -71,3 +71,9 @@ Retouched with the built-in imagegen editing tool to tighten the crop, balance r
 Retouched with the built-in imagegen editing tool to reduce reflections, improve stone detail, clean the fabric background, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
 
 - `20261116_145813.jpg` -> `images/watermarked/amethyst-black-obsidian-bracelet.png`
+
+## Sandalwood and black obsidian St. Benedict rosary
+
+Retouched with the built-in imagegen editing tool to remove the notebook binding, clean the background, improve exposure and devotional details, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
+
+- `20261102_102113.jpg` -> `images/watermarked/sandalwood-obsidian-st-benedict-rosary.png`
