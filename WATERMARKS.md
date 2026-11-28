@@ -59,3 +59,9 @@ Retouched with the built-in imagegen editing tool to improve the crop and lighti
 Retouched with the built-in imagegen editing tool to focus the crop, balance the lighting, remove the partial tag and lint, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
 
 - `20261120_150551.jpg` -> `images/watermarked/jadeite-good-luck-red-cord-bracelet.png`
+
+## Burmese jadeite lucky barrel bracelet
+
+Retouched with the built-in imagegen editing tool to tighten the crop, balance reflections, clean lint from the black background, and add the watermark style from `images/bracelet_2.png`. The source JPG remains unchanged.
+
+- `20261120_154630.jpg` -> `images/watermarked/burmese-jadeite-lucky-barrel-bracelet.png`
